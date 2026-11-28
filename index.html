@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez notre cuisine, consultez notre menu et réservez votre table.">
+  <title>Maison Haba | Restaurant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigation principale">
+
+      <a class="brand" href="#accueil">
+        <span class="brand-mark">
+          <i class="ri-restaurant-2-line"></i>
+        </span>
+        <span>Maison <em>Haba</em></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <i class="ri-menu-3-line"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">Notre histoire</a>
+        <a href="#menu">La carte</a>
+        <a href="#contact">Contact</a>
+
+        <a class="btn btn-small" href="#reservation">
+          Réserver une table
+          <i class="ri-arrow-right-up-line"></i>
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+      <div class="hero-photo"></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-content wrap">
+
+        <p class="eyebrow">
+          <span></span>
+          RESTAURANT • CUISINE AUTHENTIQUE
+        </p>
+
+        <h1>
+          Le goût des<br>
+          <em>bons moments.</em>
+        </h1>
+
+        <p class="hero-copy">
+          Une cuisine généreuse, des produits soigneusement choisis
+          et une atmosphère où l’on aime se retrouver.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#menu">
+            Découvrir la carte
+            <i class="ri-arrow-down-line"></i>
+          </a>
+
+          <a class="text-link" href="#reservation">
+            Réserver une table
+            <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <i class="ri-time-line"></i>
+          <span>Ouvert tous les jours · 12h00 – 23h00</span>
+        </div>
+
+      </div>
+
+      <div class="hero-stamp">
+        <span>CUISINÉ AVEC</span>
+        <strong>♥</strong>
+        <span>PASSION</span>
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="intro section wrap" id="apropos">
+
+      <div class="intro-image">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+          alt="Table élégante dressée dans un restaurant"
+          loading="lazy"
+        >
+
+        <div class="image-tag">
+          <strong>Depuis 2018</strong>
+          <span>Le plaisir de bien recevoir</span>
+        </div>
+      </div>
+
+      <div class="intro-copy">
+
+        <p class="eyebrow eyebrow-dark">
+          BIENVENUE CHEZ NOUS
+        </p>
+
+        <h2>
+          Plus qu’un repas,<br>
+          <em>un vrai moment.</em>
+        </h2>
+
+        <p>
+          Chez Maison Haba, nous croyons que les meilleurs souvenirs
+          se créent autour d’une belle table. Notre équipe met à l’honneur
+          des recettes inspirées, des ingrédients de qualité et le plaisir
+          de partager.
+        </p>
+
+        <p>
+          Installez-vous, prenez le temps et laissez-vous guider par les saveurs.
+        </p>
+
+        <a class="under-link" href="#reservation">
+          Venez nous rendre visite
+          <i class="ri-arrow-right-up-line"></i>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section" id="menu">
+
+      <div class="wrap">
+
+        <div class="section-heading">
+
+          <div>
+            <p class="eyebrow eyebrow-dark">NOTRE SÉLECTION</p>
+
+            <h2>
+              Une carte qui donne<br>
+              <em>envie de savourer.</em>
+            </h2>
+          </div>
+
+          <p>
+            Des assiettes préparées avec soin, des produits frais
+            et une touche de créativité dans chaque recette.
+          </p>
+
+        </div>
+
+        <div class="menu-filters" role="group" aria-label="Filtrer le menu">
+
+          <button class="filter-btn active" data-category="all">Tout</button>
+          <button class="filter-btn" data-category="entrees">Entrées</button>
+          <button class="filter-btn" data-category="plats">Plats</button>
+          <button class="filter-btn" data-category="desserts">Desserts</button>
+          <button class="filter-btn" data-category="boissons">Boissons</button>
+
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <p class="menu-footnote">
+          Les prix et la disponibilité peuvent varier.
+          Pour toute question, contactez-nous sur WhatsApp.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+
+      <div class="quote-bg"></div>
+      <div class="quote-overlay"></div>
+
+      <div class="quote-content wrap">
+
+        <span class="quote-mark">“</span>
+
+        <h2>
+          La bonne cuisine est<br>
+          <em>celle que l’on partage.</em>
+        </h2>
+
+        <p>
+          Un accueil chaleureux, une assiette sincère,
+          un souvenir qui reste.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation section wrap" id="reservation">
+
+      <div class="reservation-copy">
+
+        <p class="eyebrow eyebrow-dark">À VOTRE TABLE</p>
+
+        <h2>
+          Votre prochaine<br>
+          <em>belle soirée commence ici.</em>
+        </h2>
+
+        <p>
+          Un déjeuner en famille, un dîner entre amis ou une occasion spéciale ?
+          Envoyez-nous votre demande de réservation.
+          Nous vous confirmerons les disponibilités sur WhatsApp.
+        </p>
+
+        <div class="reservation-detail">
+          <i class="ri-phone-line"></i>
+
+          <div>
+            <span>Une question ? Appelez-nous</span>
+            <strong>+213 555 00 00 00</strong>
+          </div>
+        </div>
+
+        <div class="reservation-detail">
+          <i class="ri-time-line"></i>
+
+          <div>
+            <span>Nos horaires</span>
+            <strong>Tous les jours · 12h00 – 23h00</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <form class="reservation-form" id="reservationForm">
+
+        <h3>Réserver une table</h3>
+        <p>Remplissez les informations ci-dessous.</p>
+
+        <label>
+          Votre nom
+          <input name="name" type="text" placeholder="Nom et prénom" required>
+        </label>
+
+        <div class="form-row">
+
+          <label>
+            Téléphone
+            <input name="phone" type="tel" placeholder="+213 ..." required>
+          </label>
+
+          <label>
+            Nombre de personnes
+            <select name="guests" required>
+              <option value="1">1 personne</option>
+              <option value="2" selected>2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4">4 personnes</option>
+              <option value="5">5 personnes</option>
+              <option value="6">6 personnes</option>
+              <option value="7+">7 personnes ou plus</option>
+            </select>
+          </label>
+
+        </div>
+
+        <div class="form-row">
+
+          <label>
+            Date souhaitée
+            <input name="date" type="date" required>
+          </label>
+
+          <label>
+            Heure souhaitée
+            <select name="time" required>
+              <option>12:00</option>
+              <option>13:00</option>
+              <option>14:00</option>
+              <option>19:00</option>
+              <option>20:00</option>
+              <option>21:00</option>
+              <option>22:00</option>
+            </select>
+          </label>
+
+        </div>
+
+        <label>
+          Une demande particulière
+          <textarea name="notes" rows="3" placeholder="Occasion spéciale, préférences..."></textarea>
+        </label>
+
+        <button class="btn btn-full" type="submit">
+          Envoyer la réservation
+          <i class="ri-whatsapp-line"></i>
+        </button>
+
+        <small>
+          Votre demande sera envoyée sur WhatsApp.
+          La réservation n’est confirmée qu’après notre réponse.
+        </small>
+
+      </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="location-section section" id="contact">
+
+      <div class="wrap location-grid">
+
+        <div>
+
+          <p class="eyebrow eyebrow-dark">NOUS TROUVER</p>
+
+          <h2>
+            On vous garde<br>
+            <em>une place ?</em>
+          </h2>
+
+          <p class="location-intro">
+            Retrouvez-nous et venez profiter d’un bon moment.
+            Nous serons ravis de vous accueillir.
+          </p>
+
+          <div class="contact-line">
+            <i class="ri-map-pin-2-line"></i>
+
+            <div>
+              <span>Adresse</span>
+              <strong>Votre adresse, Alger, Algérie</strong>
+            </div>
+          </div>
+
+          <div class="contact-line">
+            <i class="ri-phone-line"></i>
+
+            <div>
+              <span>Téléphone</span>
+              <strong>+213 555 00 00 00</strong>
+            </div>
+          </div>
+
+          <div class="contact-line">
+            <i class="ri-mail-line"></i>
+
+            <div>
+              <span>Email</span>
+              <strong>bonjour@maisonHaba.dz</strong>
+            </div>
+          </div>
+
+          <a
+            class="btn"
+            href="https://www.google.com/maps/search/?api=1&query=Alger%2C%20Alg%C3%A9rie"
+            target="_blank"
+            rel="noopener"
+          >
+            Itinéraire Google Maps
+            <i class="ri-map-pin-line"></i>
+          </a>
+
+        </div>
+
+        <div class="map-frame">
+
+          <iframe
+            title="Carte Google Maps - Alger"
+            src="https://www.google.com/maps?q=Alger%2C%20Alg%C3%A9rie&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="wrap footer-inner">
+
+      <a class="brand brand-light" href="#accueil">
+        <span class="brand-mark">
+          <i class="ri-restaurant-2-line"></i>
+        </span>
+        <span>Maison <em>Haba</em></span>
+      </a>
+
+      <p>Une cuisine sincère, des moments précieux.</p>
+
+      <div class="socials">
+
+        <a href="#" aria-label="Instagram">
+          <i class="ri-instagram-line"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="ri-facebook-fill"></i>
+        </a>
+
+        <a href="#" data-whatsapp aria-label="WhatsApp">
+          <i class="ri-whatsapp-line"></i>
+        </a>
+
+      </div>
+
+      <small>
+        © <span id="year"></span> Maison Haba. Tous droits réservés.
+      </small>
+
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="#" data-whatsapp aria-label="Commander sur WhatsApp">
+    <i class="ri-whatsapp-line"></i>
+  </a>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
